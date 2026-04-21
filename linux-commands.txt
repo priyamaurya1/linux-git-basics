@@ -1,0 +1,8 @@
+Basic Linux Commands:
+
+ls - list files
+cd - change directory
+mkdir - create folder
+pwd - current directory path
+touch - create file
+added linux commands
